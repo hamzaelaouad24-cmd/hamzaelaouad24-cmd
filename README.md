@@ -1,40 +1,35 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0F172A,100:1E3A8A&height=200&text=Hamza%20El%20Aouad&fontSize=60&fontColor=38BDF8&desc=%C3%A9tudiant%20en%202e%20ann%C3%A9e%20de%20cybers%C3%A9curit%C3%A9&fontAlignY=42&descAlignY=68&descSize=22" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F3A,100:0B1F3A&height=160&text=Hamza%20El%20Aouad&fontSize=52&fontColor=F97316&desc=%C3%A9tudiant%20en%202e%20ann%C3%A9e%20de%20cybers%C3%A9curit%C3%A9&fontAlignY=40&descAlignY=72&descSize=20" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=root%40hamza%3A~%23+.%2Finit.sh+--cyber;EL+AOUAD+HAMZA;Pentest+%7C+SOC;R%C3%A9seau+%26+S%C3%A9curit%C3%A9" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F97316&center=true&vCenter=true&width=600&lines=%5BSOC%5D+surveillance+et+analyse;%5BR%C3%89SEAU%5D+infrastructure;%5BS%C3%89CURIT%C3%89%5D+pentest+et+d%C3%A9fense" />
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0F172A?style=for-the-badge)](https://www.linkedin.com/in/el-aouad-hamza-84a784404)
-[![TryHackMe](https://img.shields.io/badge/TRYHACKME-0F172A?style=for-the-badge&logo=tryhackme&logoColor=38BDF8)](https://tryhackme.com/p/hamzaelaouad24)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0B1F3A?style=for-the-badge)](https://www.linkedin.com/in/el-aouad-hamza-84a784404)
+[![TryHackMe](https://img.shields.io/badge/TRYHACKME-DC2626?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/hamzaelaouad24)
 
-![Visiteurs](https://komarev.com/ghpvc/?username=hamzaelaouad24-cmd&label=visiteurs+d%C3%A9tect%C3%A9s&color=1E3A8A)
+![Visiteurs](https://komarev.com/ghpvc/?username=hamzaelaouad24-cmd&label=visiteurs+d%C3%A9tect%C3%A9s&color=F97316)
 
 </div>
 
 ---
 
-```console
-┌──(hamza㉿lab)-[~]
-└─$ whoami
-EL AOUAD HAMZA : étudiant en 2e année de cybersécurité
+## 🖥️ Tableau de bord
 
-┌──(hamza㉿lab)-[~]
-└─$ cat status.txt
-[*] domaines       : SOC, réseau, sécurité
-[*] terrain de jeu : TryHackMe
-```
+| 📌 Statut | 🎯 Domaines | 🧪 Entraînement |
+|:---:|:---:|:---:|
+| Étudiant en 2e année | SOC · Réseau · Sécurité | TryHackMe |
 
-## ⚡ `./arsenal --list`
+## 🛠️ Outils
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=kali,linux,ubuntu,debian,windows,powershell,bash,py,c,mysql,docker,git,github,nginx,vscode,pycharm,latex&perline=9" />
 
-`🎯 domaines/`
+</div>
 
-![](https://img.shields.io/badge/SOC-0F172A?style=for-the-badge) ![](https://img.shields.io/badge/R%C3%89SEAU-0F172A?style=for-the-badge) ![](https://img.shields.io/badge/S%C3%89CURIT%C3%89-0F172A?style=for-the-badge)
+## 📊 Activité
 
-<br><br>
+<div align="center">
 
 <img width="100%" src="https://raw.githubusercontent.com/hamzaelaouad24-cmd/hamzaelaouad24-cmd/output/snake.svg" />
 
@@ -42,10 +37,8 @@ EL AOUAD HAMZA : étudiant en 2e année de cybersécurité
 
 ---
 
-```console
-┌──(hamza㉿lab)-[~]
-└─$ nc -lvnp 443
-listening on [any] 443 ... envie d'échanger sur un projet ou un lab ? → LinkedIn
-```
+<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1E3A8A&height=4" />
+📡 Envie d’échanger sur un projet ou un lab ? Retrouve-moi sur [LinkedIn](https://www.linkedin.com/in/el-aouad-hamza-84a784404).
+
+</div>
